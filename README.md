@@ -39,6 +39,8 @@ Exit codes are `0` for a successful report and `2` for invalid input.
 
 JSON mode prints one object per date. Each object contains `value`, `weekday`, `iso_year`, `iso_week`, `iso_weekday`, and `day_of_year`.
 
+The array is ordered by date, starting with the date passed on the command line.
+
 ```sh
 PYTHONPATH=src python -m dateinfo 2024-01-01 --range 2 --json
 ```
